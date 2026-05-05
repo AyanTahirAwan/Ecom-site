@@ -1,0 +1,1346 @@
+{
+  "id": "00000000-0000-0000-0000-000000000000",
+  "slug": "00000000-0000-0000-0000-000000000000",
+  "name": "database.json",
+  "sources": [
+    {
+      "id": "98006620-7170-46c5-8740-3c9d395729a5",
+      "name": "database.json",
+      "kind": {
+        "kind": "JsonLocalFile",
+        "name": "database.json",
+        "size": 4777,
+        "modified": 1678724688831
+      },
+      "content": [],
+      "tables": [
+        {
+          "schema": "public",
+          "table": "carts",
+          "columns": [
+            {
+              "name": "id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "user_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "carts_pk",
+            "columns": [
+              "id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "carts_item",
+          "columns": [
+            {
+              "name": "id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "quantity",
+              "type": "int(11)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "product_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "cart_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "carts_item_pk",
+            "columns": [
+              "id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "inventory",
+          "columns": [
+            {
+              "name": "id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "product_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "warehouse_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "amount",
+              "type": "int(11)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "updated_at",
+              "type": "datetime",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "inventory_pk",
+            "columns": [
+              "id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "migrations",
+          "columns": [
+            {
+              "name": "id",
+              "type": "int(11)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "name",
+              "type": "varchar(255)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "run_on",
+              "type": "datetime",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "migrations_pk",
+            "columns": [
+              "id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "order_items",
+          "columns": [
+            {
+              "name": "id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "price_at_purchase",
+              "type": "decimal(10,2)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "quantity",
+              "type": "int(11)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "cancelled_at",
+              "type": "datetime",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "order_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "product_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "order_items_pk",
+            "columns": [
+              "id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "orders",
+          "columns": [
+            {
+              "name": "id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "status",
+              "type": "enum('PENDING','CONFIRMED','CANCELLED')",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "total",
+              "type": "decimal(10,2)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "user_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "cart_id",
+              "type": "binary(16)",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "timestamp",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "orders_pk",
+            "columns": [
+              "id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "password_recovery_requests",
+          "columns": [
+            {
+              "name": "password_recovery_request_id",
+              "type": "int(11)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "user_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "shortcode",
+              "type": "varchar(40)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "recovered_at",
+              "type": "datetime",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "expiry_date",
+              "type": "timestamp",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "password_recovery_requests_pk",
+            "columns": [
+              "password_recovery_request_id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "product_tags",
+          "columns": [
+            {
+              "name": "tag_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "product_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "product_tags_pk",
+            "columns": [
+              "tag_id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "products",
+          "columns": [
+            {
+              "name": "id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "product_name",
+              "type": "varchar(50)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "status",
+              "type": "enum('IN_STOCK','OUT_OF_STOCK','PULLED')",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "base_price",
+              "type": "decimal(10,2)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "description",
+              "type": "varchar(255)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "products_pk",
+            "columns": [
+              "id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "promotions",
+          "columns": [
+            {
+              "name": "id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "product_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "sale_percent",
+              "type": "int(11)",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "starts_at",
+              "type": "date",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "ends_at",
+              "type": "date",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "promotions_pk",
+            "columns": [
+              "id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "refresh_tokens",
+          "columns": [
+            {
+              "name": "id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "user_id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "token_hash",
+              "type": "varchar(64)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "expires_at",
+              "type": "timestamp",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "timestamp",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "revoked",
+              "type": "tinyint(1)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "refresh_tokens_pk",
+            "columns": [
+              "id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "tags",
+          "columns": [
+            {
+              "name": "id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "tag_name",
+              "type": "varchar(256)",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "timestamp",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "tags_pk",
+            "columns": [
+              "id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "users",
+          "columns": [
+            {
+              "name": "id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "role",
+              "type": "enum('ADMIN','BUYER','SELLER')",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "status",
+              "type": "enum('ACTIVE','DEACTIVATED')",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "first_name",
+              "type": "varchar(50)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "last_name",
+              "type": "varchar(50)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "email",
+              "type": "varchar(50)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "password_hash",
+              "type": "varchar(255)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "datetime",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "users_pk",
+            "columns": [
+              "id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "schema": "public",
+          "table": "warehouses",
+          "columns": [
+            {
+              "name": "id",
+              "type": "binary(16)",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "name",
+              "type": "varchar(256)",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "location",
+              "type": "varchar(256)",
+              "nullable": true,
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            },
+            {
+              "name": "created_at",
+              "type": "timestamp",
+              "origins": [
+                {
+                  "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                  "lines": []
+                }
+              ]
+            }
+          ],
+          "primaryKey": {
+            "name": "warehouses_pk",
+            "columns": [
+              "id"
+            ],
+            "origins": [
+              {
+                "id": "98006620-7170-46c5-8740-3c9d395729a5",
+                "lines": []
+              }
+            ]
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        }
+      ],
+      "relations": [
+        {
+          "name": "carts_user_id_fk",
+          "src": {
+            "table": "public.carts",
+            "column": "user_id"
+          },
+          "ref": {
+            "table": "public.users",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "carts_item_product_id_fk",
+          "src": {
+            "table": "public.carts_item",
+            "column": "product_id"
+          },
+          "ref": {
+            "table": "public.products",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "carts_item_cart_id_fk",
+          "src": {
+            "table": "public.carts_item",
+            "column": "cart_id"
+          },
+          "ref": {
+            "table": "public.carts",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "inventory_product_id_fk",
+          "src": {
+            "table": "public.inventory",
+            "column": "product_id"
+          },
+          "ref": {
+            "table": "public.products",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "inventory_warehouse_id_fk",
+          "src": {
+            "table": "public.inventory",
+            "column": "warehouse_id"
+          },
+          "ref": {
+            "table": "public.warehouses",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "order_items_order_id_fk",
+          "src": {
+            "table": "public.order_items",
+            "column": "order_id"
+          },
+          "ref": {
+            "table": "public.orders",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "order_items_product_id_fk",
+          "src": {
+            "table": "public.order_items",
+            "column": "product_id"
+          },
+          "ref": {
+            "table": "public.products",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "orders_user_id_fk",
+          "src": {
+            "table": "public.orders",
+            "column": "user_id"
+          },
+          "ref": {
+            "table": "public.users",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "orders_cart_id_fk",
+          "src": {
+            "table": "public.orders",
+            "column": "cart_id"
+          },
+          "ref": {
+            "table": "public.carts",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "password_recovery_requests_user_id_fk",
+          "src": {
+            "table": "public.password_recovery_requests",
+            "column": "user_id"
+          },
+          "ref": {
+            "table": "public.users",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "product_tags_tag_id_fk",
+          "src": {
+            "table": "public.product_tags",
+            "column": "tag_id"
+          },
+          "ref": {
+            "table": "public.tags",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "product_tags_product_id_fk",
+          "src": {
+            "table": "public.product_tags",
+            "column": "product_id"
+          },
+          "ref": {
+            "table": "public.products",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "promotions_product_id_fk",
+          "src": {
+            "table": "public.promotions",
+            "column": "product_id"
+          },
+          "ref": {
+            "table": "public.products",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        },
+        {
+          "name": "refresh_tokens_user_id_fk",
+          "src": {
+            "table": "public.refresh_tokens",
+            "column": "user_id"
+          },
+          "ref": {
+            "table": "public.users",
+            "column": "id"
+          },
+          "origins": [
+            {
+              "id": "98006620-7170-46c5-8740-3c9d395729a5",
+              "lines": []
+            }
+          ]
+        }
+      ],
+      "createdAt": 1678741101893,
+      "updatedAt": 1678741101893
+    }
+  ],
+  "usedLayout": "first layout",
+  "layouts": {
+    "first layout": {
+      "canvas": {
+        "position": {
+          "left": 0,
+          "top": 0
+        },
+        "zoom": 1
+      },
+      "tables": [],
+      "createdAt": 1777028172108,
+      "updatedAt": 1777028192109
+    },
+    "initial layout": {
+      "canvas": {
+        "position": {
+          "left": -30.53125,
+          "top": -1.515625
+        },
+        "zoom": 1
+      },
+      "tables": [],
+      "createdAt": 1678741101893,
+      "updatedAt": 1678741806926
+    }
+  },
+  "settings": {
+    "defaultSchema": "public"
+  },
+  "storage": "local",
+  "visibility": "none",
+  "createdAt": 1777028081269,
+  "updatedAt": 1777028081269,
+  "version": 2
+}
